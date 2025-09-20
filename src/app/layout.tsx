@@ -18,15 +18,15 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
-      <body className={inter.className}>
-        <ThemeProvider>
-          <ThemeWrapper>
-            <ToastProvider />
-            {children}
-          </ThemeWrapper>
-        </ThemeProvider>
-      </body>
-    </html>
-  )
+  <html lang="pt-BR">
+    <body className={inter.className} suppressHydrationWarning>
+      <ThemeProvider>
+        <ThemeWrapper>
+          <ToastProvider />
+          {children}
+        </ThemeWrapper>
+      </ThemeProvider>
+    </body>
+  </html>
+)
 }
