@@ -56,3 +56,11 @@
 .animate-float {
   animation: float 3s ease-in-out infinite;
 }
+
+input[type="checkbox"]:checked ~ .dot {
+  transform: translateX(100%);
+}
+
+input[type="checkbox"]:checked ~ .block {
+  background-color: #3b82f6;
+}

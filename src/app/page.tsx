@@ -136,26 +136,26 @@ export default function HomePage() {
   const otherBoards = filteredBoards.filter(board => !favorites.includes(board.id))
 
   const menuItems = [
-    { 
-      icon: <LayoutDashboard size={20} />, 
-      label: 'Dashboard', 
-      onClick: () => router.push('/dashboard'),
-      color: 'text-blue-600'
-    },
-    { 
-      icon: <Trello size={20} />, 
-      label: 'Quadros', 
-      onClick: () => setMobileMenuOpen(false), 
-      active: true,
-      color: 'text-green-600'
-    },
-    { 
-      icon: <Settings size={20} />, 
-      label: 'Configurações', 
-      onClick: () => router.push('/settings'),
-      color: 'text-purple-600'
-    },
-  ]
+  { 
+    icon: <LayoutDashboard size={20} />, 
+    label: 'Dashboard', 
+    onClick: () => router.push('/dashboard'),
+    color: 'text-blue-600'
+  },
+  { 
+    icon: <Trello size={20} />, 
+    label: 'Quadros', 
+    onClick: () => setMobileMenuOpen(false), 
+    active: true,
+    color: 'text-green-600'
+  },
+  { 
+    icon: <Settings size={20} />, 
+    label: 'Configurações', 
+    onClick: () => router.push('/settings'),
+    color: 'text-purple-600'
+  },
+]
 
   return (
     <AuthGuard>
