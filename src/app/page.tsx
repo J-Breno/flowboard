@@ -110,7 +110,6 @@ export default function HomePage() {
     localStorage.setItem('boards', JSON.stringify(updatedBoards))
     setBoards(prev => prev.filter(board => board.id !== boardId))
     
-    // Remover dos favoritos também
     const updatedFavorites = favorites.filter(id => id !== boardId)
     setFavorites(updatedFavorites)
     localStorage.setItem('favorites', JSON.stringify(updatedFavorites))
@@ -136,7 +135,7 @@ export default function HomePage() {
   const otherBoards = filteredBoards.filter(board => !favorites.includes(board.id))
 
   const menuItems = [
-  { 
+    { 
     icon: <LayoutDashboard size={20} />, 
     label: 'Dashboard', 
     onClick: () => router.push('/dashboard'),

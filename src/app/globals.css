@@ -64,3 +64,9 @@ input[type="checkbox"]:checked ~ .dot {
 input[type="checkbox"]:checked ~ .block {
   background-color: #3b82f6;
 }
+
+.bar-chart-container {
+  min-height: 160px;
+  display: flex;
+  align-items: flex-end;
+}
